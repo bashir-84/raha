@@ -45,3 +45,12 @@
 .fayyazi-art span{font-size:10px;letter-spacing:.14em}
 .case-cover img.hamayoon-case-image{height:auto;object-fit:contain}
 .slide img.hamayoon-case-image,.final-output img.hamayoon-case-image{height:clamp(380px,75svh,900px);object-fit:contain;object-position:center;background:var(--card)}
+.contact-dialog-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:24px}
+.contact-dialog-links .button{gap:8px;padding:12px}
+.case-study-menu{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:700px){.case-study-menu{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.archive-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.archive-card,.archive-card .project-art{min-width:0}
+.fayyazi-card-art{min-height:clamp(245px,40svh,430px)}
+@media(max-width:700px){.archive-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:360px){.case-heading h1{font-size:clamp(42px,16vw,58px)}}

@@ -34,7 +34,8 @@ export const heroLabels = [
 ];
 
 export const contactLinks = [
- {label:'Instagram',url:null,icon:'instagram'}, {label:'WhatsApp',url:null,icon:'whatsapp'},
- {label:'LinkedIn',url:null,icon:'linkedin'}, {label:'Telegram',url:null,icon:'telegram'},
- {label:'Phone',url:null,icon:'phone'}, {label:'Email',url:null,icon:'email'}
+ {label:'WhatsApp',url:'https://wa.me/989388612395',icon:'whatsapp'},
+ {label:'Telegram',url:'https://t.me/Rahabareghi',icon:'telegram'},
+ {label:'Phone',url:'tel:+989388612395',icon:'phone'},
+ {label:'Email',url:`mailto:${profile.email}`,icon:'email'}
 ];
