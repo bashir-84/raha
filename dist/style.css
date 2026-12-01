@@ -40,3 +40,6 @@
 .fayyazi-title-card{min-height:clamp(240px,44vw,520px);display:grid;place-content:center;gap:18px;text-align:center;background:#343825;color:#f5ebd2;border-radius:10px;padding:20px}
 .fayyazi-title-card strong{font:clamp(42px,12vw,160px)/1 Georgia,serif;letter-spacing:-.04em}
 .fayyazi-title-card span{font-size:clamp(9px,1.3vw,14px);letter-spacing:.14em}
+.fayyazi-art{display:grid;align-content:center;justify-items:center;gap:14px;min-height:clamp(235px,44vw,560px);width:100%;border-radius:10px;padding:24px;text-align:center;background:#343825;color:#f5ebd2;border:1px solid #aa8952}
+.fayyazi-art strong{font:clamp(32px,8vw,104px)/1.04 Georgia,serif}
+.fayyazi-art span{font-size:10px;letter-spacing:.14em}
