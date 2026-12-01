@@ -20,8 +20,8 @@ export const projectDetails = {
     sketch: 'I turned the fox from the existing logo into two colored-pencil characters that help introduce categories and store features.',
     decision: 'I carried the same visual language across the store and reviewed the implementation with the development team.',
     learning: 'Illustration can support navigation and explain features while giving the store a recognizable identity.',
-    captions: ['Hamayoon — website design', 'Hamayoon — visual details'],
-    images: ['hamayoon',1,[2,3],3]
+    captions: ['Hamayoon — full website layout', 'Hamayoon — project artwork'],
+    images: ['hamayoon',2,[1,3],3], imageSizes: {1:[446,1440],2:[1440,810],3:[960,1440]}
   },
   fayyazi: {
     role: 'UI design · First phase', duration: '1.5 months', year: 'Client project · Persian website', tools: 'Figma · Photoshop · Illustrator · AI tools',

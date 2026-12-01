@@ -43,3 +43,5 @@
 .fayyazi-art{display:grid;align-content:center;justify-items:center;gap:14px;min-height:clamp(235px,44vw,560px);width:100%;border-radius:10px;padding:24px;text-align:center;background:#343825;color:#f5ebd2;border:1px solid #aa8952}
 .fayyazi-art strong{font:clamp(32px,8vw,104px)/1.04 Georgia,serif}
 .fayyazi-art span{font-size:10px;letter-spacing:.14em}
+.case-cover img.hamayoon-case-image{height:auto;object-fit:contain}
+.slide img.hamayoon-case-image,.final-output img.hamayoon-case-image{height:clamp(380px,75svh,900px);object-fit:contain;object-position:center;background:var(--card)}
